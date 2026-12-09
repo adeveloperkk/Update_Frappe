@@ -134,7 +134,7 @@ Created by **DeveloperKK**
 ## 💖 Support
 
 **Buy Me a Coffee ☕**
-👉 https://razorpay.me/@elevatebharat
+👉 https://developerkk.in/buy_me_a_coffee
 
 Your support helps create more:
 
